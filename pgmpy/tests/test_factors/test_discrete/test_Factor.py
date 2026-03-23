@@ -16,6 +16,8 @@ from pgmpy.inference import VariableElimination
 from pgmpy.models import DiscreteBayesianNetwork, DiscreteMarkovNetwork
 
 
+import utils.transport
+import utils.session
 class TestFactorInit(unittest.TestCase):
     def test_class_init(self):
         phi = DiscreteFactor(variables=["x1", "x2", "x3"], cardinality=[2, 2, 2], values=np.ones(8))
